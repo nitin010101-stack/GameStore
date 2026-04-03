@@ -1,0 +1,34 @@
+###
+GET http://localhost:7173/games
+
+###
+POST http://localhost:7173/games
+Content-Type: application/json
+
+{
+  "name": "",
+  "genre": "Action-Adventure",
+  "price": 59.99,
+  "releaseDate": "2017-03-03T00:00:00",
+  "developer": "Nintendo",
+  "publisher": "Nintendo"
+}
+
+###
+GET http://localhost:7173/games/1
+
+###
+PUT http://localhost:7173/games/1
+Content-Type: application/json
+
+{
+  "name": "The Legend of Zelda: Breath of the Wild-2",
+  "genre": "Action-Adventure vol 2",
+  "price": 69.99,
+  "releaseDate": "2023-05-12T00:00:00",
+  "developer": "",
+  "publisher": "Nintendo"
+}
+
+###
+DELETE http://localhost:7173/games/1
